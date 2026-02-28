@@ -1,0 +1,60 @@
+2026-02-25 17:13:24,534 - INFO - ����� ��������: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:13:24,534 - DEBUG - ������ ��������
+2026-02-25 17:13:24,535 - DEBUG - Selenium Manager binary found at: C:\Users\����\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2026-02-25 17:13:24,536 - DEBUG - Executing process: C:\Users\����\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser chrome --debug --language-binding python --output json
+2026-02-25 17:14:43,931 - INFO - Старт проверки: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:14:43,957 - DEBUG - Запуск браузера
+2026-02-25 17:14:43,959 - DEBUG - Selenium Manager binary found at: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2026-02-25 17:14:43,959 - DEBUG - Executing process: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser chrome --debug --language-binding python --output json
+2026-02-25 17:15:02,614 - INFO - Старт проверки: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:15:02,615 - DEBUG - Запуск браузера
+2026-02-25 17:15:02,617 - DEBUG - Selenium Manager binary found at: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2026-02-25 17:15:02,618 - DEBUG - Executing process: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser chrome --debug --language-binding python --output json
+2026-02-25 17:17:09,828 - INFO - Старт проверки: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:17:09,829 - DEBUG - Инициализация драйвера...
+2026-02-25 17:17:09,830 - DEBUG - Selenium Manager binary found at: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2026-02-25 17:17:09,830 - DEBUG - Executing process: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser chrome --debug --language-binding python --output json
+2026-02-25 17:29:33,103 - INFO - ==================================================
+2026-02-25 17:29:33,103 - INFO - PRODUCT CHECK STARTED
+2026-02-25 17:29:33,103 - INFO - URL: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:29:33,103 - INFO - ==================================================
+2026-02-25 17:29:33,103 - DEBUG - Step 1: Configuring Edge options
+2026-02-25 17:29:33,103 - DEBUG - Step 2: Launching Edge driver
+2026-02-25 17:29:33,104 - DEBUG - Selenium Manager binary found at: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2026-02-25 17:29:33,104 - DEBUG - Executing process: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser MicrosoftEdge --debug --language-binding python --output json
+2026-02-25 17:29:33,163 - DEBUG - msedgedriver not found in PATH
+2026-02-25 17:29:33,163 - DEBUG - MicrosoftEdge detected at C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+2026-02-25 17:29:33,163 - DEBUG - Detected browser: MicrosoftEdge 145.0.3800.70
+2026-02-25 17:29:33,163 - DEBUG - Required driver: msedgedriver 145.0.3800.70
+2026-02-25 17:29:33,163 - DEBUG - msedgedriver 145.0.3800.70 already in the cache
+2026-02-25 17:29:33,163 - DEBUG - Driver path: C:\Users\влад\.cache\selenium\msedgedriver\win64\145.0.3800.70\msedgedriver.exe
+2026-02-25 17:29:33,163 - DEBUG - Browser path: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+2026-02-25 17:29:33,169 - DEBUG - Started executable: `C:\Users\влад\.cache\selenium\msedgedriver\win64\145.0.3800.70\msedgedriver.exe` in a child process with pid: 14296 using 0 to output -3
+2026-02-25 17:29:33,680 - DEBUG - POST http://localhost:52327/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'ms:edgeOptions': {'extensions': [], 'binary': 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', 'args': ['--headless=new', '--no-sandbox', '--disable-blink-features=AutomationControlled', '--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0']}}}}
+2026-02-25 17:29:33,681 - DEBUG - Starting new HTTP connection (1): localhost:52327
+2026-02-25 17:29:34,280 - DEBUG - http://localhost:52327 "POST /session HTTP/1.1" 200 0
+2026-02-25 17:29:34,280 - DEBUG - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"MicrosoftEdge","browserVersion":"145.0.3800.70","fedcm:accounts":true,"goog:processID":21180,"ms:edgeOptions":{"debuggerAddress":"localhost:52330"},"msedge":{"msedgedriverVersion":"145.0.3800.70 (57ed5ba8de27a7a152c258d140e6d32df64563a1)","userDataDir":"C:\\Users\\EAF7~1\\AppData\\Local\\Temp\\scoped_dir14296_241570850"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"ce0a883ea0cb3fb240a6f5d364b693b4"}} | headers=HTTPHeaderDict({'Content-Length': '877', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-25 17:29:34,280 - DEBUG - Finished Request
+2026-02-25 17:29:34,280 - INFO - Browser launched successfully
+2026-02-25 17:29:34,280 - DEBUG - Step 3: Navigating to product page
+2026-02-25 17:29:34,280 - DEBUG - POST http://localhost:52327/session/ce0a883ea0cb3fb240a6f5d364b693b4/url {'url': 'https://www.lamoda.ru/p/MP002XW12ZVT/'}
+2026-02-25 17:29:35,814 - DEBUG - http://localhost:52327 "POST /session/ce0a883ea0cb3fb240a6f5d364b693b4/url HTTP/1.1" 200 0
+2026-02-25 17:29:35,815 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-25 17:29:35,815 - DEBUG - Finished Request
+2026-02-25 17:29:35,815 - INFO - Page loaded, waiting for content...
+2026-02-25 17:29:35,815 - DEBUG - Step 4: Waiting for dynamic content
+2026-02-25 17:29:40,815 - DEBUG - Step 5: Analyzing page source
+2026-02-25 17:29:40,815 - DEBUG - GET http://localhost:52327/session/ce0a883ea0cb3fb240a6f5d364b693b4/source {}
+2026-02-25 17:29:40,819 - DEBUG - http://localhost:52327 "GET /session/ce0a883ea0cb3fb240a6f5d364b693b4/source HTTP/1.1" 200 0
+2026-02-25 17:29:40,819 - DEBUG - Remote response: status=200 | data={"value":"\u003Chtml lang=\"ru\">\u003Chead>\n    \u003Cmeta charset=\"utf-8\">\n    \u003Ctitle>HTTP 403\u003C/title>\n    \u003Cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    \u003Cstyle>\n        html {font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif;}\n        body {background-color:#fff;padding:15px;}\n        div.title {font-size:32px;font-weight:bold;line-height:1.2em;}\n        div.sub-title {font-size:25px;}\n        div.descr {margin-top:40px;}\n        div.footer {margin-top:80px;color:#777;}\n        div.guru {font-size:12px;color:#ccc;}\n    \u003C/style>\n\u003C/head>\n\u003Cbody>\n    \u003Cdiv class=\"container\">\n        \u003Cdiv class=\"title\">403 Error\u003C/div>\n        \u003Cdiv class=\"sub-title\">Forbidden\u003C/div>\n\n        \u003Cdiv class=\"descr\">\n            \u003Cp>Доступ к сайту www.lamoda.ru запрещен.\u003C/p>\n            \u003Cp>Попробуйте зайти на www.lamoda.ru позже, или обратитесь к администрации сайта.\u003C/p>\n        \u003C/div>\n\n        \u003Cdiv class=\"footer\">\n            \u003Cdiv class=\"guru\">\n                IP: 217.74.114.113\u003Cbr>\n                Request: GET L3FyZXJyb3IvNDAzLmh0bWw=\u003Cbr>\n                Guru meditation: S1prNHQ4Q3Bnc0FpOFpOSkdmQVI2eWtEa3JnODYyNzA=\u003Cbr>\n            \u003C/div>\n        \u003C/div>\n    \u003C/div>\n\n\n\u003C/body>\u003C/html>"} | headers=HTTPHeaderDict({'Content-Length': '1477', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-25 17:29:40,820 - DEBUG - Finished Request
+2026-02-25 17:29:40,820 - DEBUG - Page size: 1180 characters
+2026-02-25 17:29:40,820 - DEBUG - Step 6: Determining product status
+2026-02-25 17:29:40,820 - ERROR - ❌ Status: UNKNOWN (no product info found)
+2026-02-25 17:29:40,820 - DEBUG - Step 7: Finalizing
+2026-02-25 17:29:40,820 - INFO - FINAL STATUS: UNKNOWN
+2026-02-25 17:29:40,820 - DEBUG - Closing browser
+2026-02-25 17:29:40,820 - DEBUG - DELETE http://localhost:52327/session/ce0a883ea0cb3fb240a6f5d364b693b4 {}
+2026-02-25 17:29:40,870 - DEBUG - http://localhost:52327 "DELETE /session/ce0a883ea0cb3fb240a6f5d364b693b4 HTTP/1.1" 200 0
+2026-02-25 17:29:40,870 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-25 17:29:40,870 - DEBUG - Finished Request

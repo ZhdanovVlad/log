@@ -1,0 +1,72 @@
+2026-02-25 17:20:49,965 - INFO - Начало проверки товара: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:20:49,965 - DEBUG - Настройка опций браузера
+2026-02-25 17:20:49,965 - DEBUG - Запуск веб-драйвера
+2026-02-25 17:20:49,966 - DEBUG - Selenium Manager binary found at: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2026-02-25 17:20:49,966 - DEBUG - Executing process: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser chrome --debug --language-binding python --output json
+2026-02-25 17:22:30,043 - INFO - Start: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:22:30,070 - DEBUG - Setup Chrome
+2026-02-25 17:22:30,070 - DEBUG - Launch driver
+2026-02-25 17:22:30,071 - DEBUG - Selenium Manager binary found at: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2026-02-25 17:22:30,071 - DEBUG - Executing process: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser chrome --debug --language-binding python --output json
+2026-02-25 17:23:26,643 - INFO - Start: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:23:26,643 - DEBUG - Setup Edge options
+2026-02-25 17:23:26,643 - DEBUG - Install Edge driver
+2026-02-25 17:23:26,643 - INFO - ====== WebDriver manager ======
+2026-02-25 17:23:27,556 - INFO - Get LATEST edgedriver version for Edge 145.0.3800
+2026-02-25 17:23:27,559 - DEBUG - Starting new HTTPS connection (1): msedgedriver.azureedge.net:443
+2026-02-25 17:23:27,705 - CRITICAL - 💥 Error: Could not reach host. Are you offline?
+2026-02-25 17:24:26,544 - INFO - Start: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:24:26,544 - DEBUG - Setup Edge options
+2026-02-25 17:24:26,544 - DEBUG - Launch Edge driver (automatic)
+2026-02-25 17:24:26,545 - DEBUG - Selenium Manager binary found at: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2026-02-25 17:24:26,545 - DEBUG - Executing process: C:\Users\влад\AppData\Roaming\Python\Python314\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser MicrosoftEdge --debug --language-binding python --output json
+2026-02-25 17:24:52,271 - DEBUG - Sending stats to Plausible: Props { browser: "microsoftedge", browser_version: "", os: "windows", arch: "x86_64", lang: "python", selenium_version: "4.39" }
+2026-02-25 17:24:52,271 - DEBUG - msedgedriver not found in PATH
+2026-02-25 17:24:52,271 - DEBUG - MicrosoftEdge detected at C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+2026-02-25 17:24:52,271 - DEBUG - Detected browser: MicrosoftEdge 145.0.3800.70
+2026-02-25 17:24:52,271 - DEBUG - Reading msedgedriver version from https://msedgedriver.microsoft.com/LATEST_RELEASE_145_WINDOWS
+2026-02-25 17:24:52,271 - DEBUG - Required driver: msedgedriver 145.0.3800.70
+2026-02-25 17:24:52,271 - DEBUG - Acquiring lock: C:\Users\влад\.cache\selenium\msedgedriver\win64\145.0.3800.70\sm.lock
+2026-02-25 17:24:52,271 - DEBUG - Downloading msedgedriver 145.0.3800.70 from https://msedgedriver.microsoft.com/145.0.3800.70/edgedriver_win64.zip
+2026-02-25 17:24:52,271 - DEBUG - Driver path: C:\Users\влад\.cache\selenium\msedgedriver\win64\145.0.3800.70\msedgedriver.exe
+2026-02-25 17:24:52,271 - DEBUG - Browser path: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+2026-02-25 17:24:52,393 - DEBUG - Started executable: `C:\Users\влад\.cache\selenium\msedgedriver\win64\145.0.3800.70\msedgedriver.exe` in a child process with pid: 6600 using 0 to output -3
+2026-02-25 17:24:52,908 - DEBUG - POST http://localhost:55216/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'browserVersion': None, 'ms:edgeOptions': {'extensions': [], 'binary': 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe', 'args': ['--headless=new', '--no-sandbox']}}}}
+2026-02-25 17:24:52,909 - DEBUG - Starting new HTTP connection (1): localhost:55216
+2026-02-25 17:24:53,824 - DEBUG - http://localhost:55216 "POST /session HTTP/1.1" 200 0
+2026-02-25 17:24:53,824 - DEBUG - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"MicrosoftEdge","browserVersion":"145.0.3800.70","fedcm:accounts":true,"goog:processID":1180,"ms:edgeOptions":{"debuggerAddress":"localhost:53339"},"msedge":{"msedgedriverVersion":"145.0.3800.70 (57ed5ba8de27a7a152c258d140e6d32df64563a1)","userDataDir":"C:\\Users\\EAF7~1\\AppData\\Local\\Temp\\scoped_dir6600_1540589223"},"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"fa3155d72307c7325642e738767a63be"}} | headers=HTTPHeaderDict({'Content-Length': '876', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-25 17:24:53,824 - DEBUG - Finished Request
+2026-02-25 17:24:53,824 - DEBUG - Load page
+2026-02-25 17:24:53,824 - DEBUG - POST http://localhost:55216/session/fa3155d72307c7325642e738767a63be/url {'url': 'https://www.lamoda.ru/p/MP002XW12ZVT/'}
+2026-02-25 17:24:55,548 - DEBUG - http://localhost:55216 "POST /session/fa3155d72307c7325642e738767a63be/url HTTP/1.1" 200 0
+2026-02-25 17:24:55,548 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-25 17:24:55,548 - DEBUG - Finished Request
+2026-02-25 17:24:55,548 - DEBUG - POST http://localhost:55216/session/fa3155d72307c7325642e738767a63be/timeouts {'implicit': 5000}
+2026-02-25 17:24:55,550 - DEBUG - http://localhost:55216 "POST /session/fa3155d72307c7325642e738767a63be/timeouts HTTP/1.1" 200 0
+2026-02-25 17:24:55,550 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-25 17:24:55,550 - DEBUG - Finished Request
+2026-02-25 17:24:55,550 - DEBUG - Analyze page
+2026-02-25 17:24:55,550 - DEBUG - GET http://localhost:55216/session/fa3155d72307c7325642e738767a63be/source {}
+2026-02-25 17:24:55,554 - DEBUG - http://localhost:55216 "GET /session/fa3155d72307c7325642e738767a63be/source HTTP/1.1" 200 0
+2026-02-25 17:24:55,554 - DEBUG - Remote response: status=200 | data={"value":"\u003Chtml>\u003Chead>\n\u003Cmeta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n\u003Clink rel=\"icon\" href=\"data:,\">\n\u003Cmeta name=\"referrer\" content=\"no-referrer\">\n\u003Cscript src=\"/__qrator/qauth.js\" charset=\"utf-8\">\u003C/script>\n\u003C/head>\u003Cbody>\n\u003C/body>\u003C/html>"} | headers=HTTPHeaderDict({'Content-Length': '334', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-25 17:24:55,554 - DEBUG - Finished Request
+2026-02-25 17:24:55,554 - ERROR - Result: UNKNOWN
+2026-02-25 17:24:55,554 - DEBUG - Close browser
+2026-02-25 17:24:55,554 - DEBUG - DELETE http://localhost:55216/session/fa3155d72307c7325642e738767a63be {}
+2026-02-25 17:24:55,623 - DEBUG - http://localhost:55216 "DELETE /session/fa3155d72307c7325642e738767a63be HTTP/1.1" 200 0
+2026-02-25 17:24:55,623 - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-25 17:24:55,623 - DEBUG - Finished Request
+2026-02-25 17:37:26,614 - INFO - Start: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:37:26,614 - DEBUG - Setup Edge options
+2026-02-25 17:37:26,614 - DEBUG - Install Edge driver
+2026-02-25 17:37:26,614 - INFO - ====== WebDriver manager ======
+2026-02-25 17:37:27,474 - INFO - Get LATEST edgedriver version for Edge 145.0.3800
+2026-02-25 17:37:27,477 - DEBUG - Starting new HTTPS connection (1): msedgedriver.azureedge.net:443
+2026-02-25 17:37:27,618 - CRITICAL - 💥 Error: Could not reach host. Are you offline?
+2026-02-25 17:44:25,674 - INFO - Start: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:44:25,675 - DEBUG - Setup Edge options
+2026-02-25 17:44:25,675 - DEBUG - Install Edge driver
+2026-02-25 17:44:25,675 - INFO - ====== WebDriver manager ======
+2026-02-25 17:44:26,491 - INFO - Get LATEST edgedriver version for Edge 145.0.3800
+2026-02-25 17:44:26,494 - DEBUG - Starting new HTTPS connection (1): msedgedriver.azureedge.net:443
+2026-02-25 17:44:26,639 - CRITICAL - 💥 Error: Could not reach host. Are you offline?

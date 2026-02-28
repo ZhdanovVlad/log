@@ -1,0 +1,92 @@
+2026-02-25 17:03:48,032 - INFO - Запуск скрипта проверки доступности товара на Lamoda.ru
+2026-02-25 17:03:48,032 - DEBUG - Инициализация WebDriver
+2026-02-25 17:03:48,033 - DEBUG - Skipping Selenium Manager; path to chrome driver specified in Service class: chromedriver
+2026-02-25 17:03:48,033 - CRITICAL - Неожиданная ошибка: Message: Unable to obtain driver for chrome; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2026-02-25 17:03:48,033 - INFO - Работа скрипта завершена
+2026-02-25 17:07:27,443 - INFO - Запуск скрипта проверки доступности товара на Lamoda.ru (браузер: Microsoft Edge)
+2026-02-25 17:07:27,444 - DEBUG - Инициализация Microsoft Edge WebDriver
+2026-02-25 17:07:27,444 - DEBUG - Skipping Selenium Manager; path to MicrosoftEdge driver specified in Service class: C:\Users\влад\Desktop\kt4\msedgedriver.exe
+2026-02-25 17:07:27,444 - CRITICAL - Критическая ошибка: Message: Unable to obtain driver for MicrosoftEdge; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2026-02-25 17:07:27,444 - INFO - Работа скрипта завершена
+2026-02-25 17:09:32,841 - INFO - Запуск скрипта проверки доступности товара на Lamoda.ru (браузер: Microsoft Edge)
+2026-02-25 17:09:32,842 - DEBUG - Инициализация Microsoft Edge WebDriver
+2026-02-25 17:09:32,842 - DEBUG - Skipping Selenium Manager; path to MicrosoftEdge driver specified in Service class: C:\Users\влад\Desktop\kt4\msedgedriver.exe
+2026-02-25 17:09:32,842 - CRITICAL - Критическая ошибка: Message: Unable to obtain driver for MicrosoftEdge; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2026-02-25 17:09:32,842 - INFO - Работа скрипта завершена
+2026-02-25 17:46:12,717 - INFO - Запуск скрипта проверки доступности товара на Lamoda.ru (браузер: Microsoft Edge)
+2026-02-25 17:46:12,717 - INFO - Запуск проверки товара: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-25 17:46:12,717 - DEBUG - Настройка опций Edge
+2026-02-25 17:46:12,718 - DEBUG - Указание пути к драйверу Edge
+2026-02-25 17:46:12,718 - DEBUG - Запуск Edge WebDriver
+2026-02-25 17:46:12,718 - DEBUG - Skipping Selenium Manager; path to MicrosoftEdge driver specified in Service class: c:\Users\влад\Desktop\kt4\chromedriver-win64\chromedriver.exe
+2026-02-25 17:46:14,021 - DEBUG - Started executable: `c:\Users\влад\Desktop\kt4\chromedriver-win64\chromedriver.exe` in a child process with pid: 8500 using 0 to output -3
+2026-02-25 17:46:14,534 - DEBUG - POST http://localhost:62776/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'ms:edgeOptions': {'extensions': [], 'args': ['--headless=new', '--no-sandbox']}}}}
+2026-02-25 17:46:14,535 - DEBUG - Starting new HTTP connection (1): localhost:62776
+2026-02-25 17:46:14,547 - DEBUG - http://localhost:62776 "POST /session HTTP/1.1" 500 0
+2026-02-25 17:46:14,547 - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: No matching capabilities found","stacktrace":"Symbols not available. Dumping unresolved backtrace:\n\t0x7ff71ee388d5\n\t0x7ff71ee38930\n\t0x7ff71ec1165d\n\t0x7ff71ec9ec0d\n\t0x7ff71ec9dcfc\n\t0x7ff71ec9fc48\n\t0x7ff71ec9fa06\n\t0x7ff71ec5ac29\n\t0x7ff71ec5ba93\n\t0x7ff71f150620\n\t0x7ff71f14af60\n\t0x7ff71f1696c6\n\t0x7ff71ee55dd4\n\t0x7ff71ee5ed7c\n\t0x7ff71ee41ff4\n\t0x7ff71ee421a5\n\t0x7ff71ee27ed2\n\t0x7ff8a7c3e8d7\n\t0x7ff8a860c53c\n"}} | headers=HTTPHeaderDict({'Content-Length': '517', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-25 17:46:14,547 - DEBUG - Finished Request
+2026-02-25 17:46:16,569 - CRITICAL - 💥 Критическая ошибка: Message: session not created: No matching capabilities found; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff71ee388d5
+	0x7ff71ee38930
+	0x7ff71ec1165d
+	0x7ff71ec9ec0d
+	0x7ff71ec9dcfc
+	0x7ff71ec9fc48
+	0x7ff71ec9fa06
+	0x7ff71ec5ac29
+	0x7ff71ec5ba93
+	0x7ff71f150620
+	0x7ff71f14af60
+	0x7ff71f1696c6
+	0x7ff71ee55dd4
+	0x7ff71ee5ed7c
+	0x7ff71ee41ff4
+	0x7ff71ee421a5
+	0x7ff71ee27ed2
+	0x7ff8a7c3e8d7
+	0x7ff8a860c53c
+
+2026-02-25 17:46:16,570 - INFO - Результат проверки: ОШИБКА
+2026-02-25 17:46:16,570 - INFO - Работа скрипта завершена
+2026-02-28 20:58:58,832 - INFO - Запуск скрипта проверки доступности товара на Lamoda.ru (браузер: Microsoft Edge)
+2026-02-28 20:58:58,833 - INFO - Запуск проверки товара: https://www.lamoda.ru/p/MP002XW12ZVT/
+2026-02-28 20:58:58,833 - DEBUG - Настройка опций Edge
+2026-02-28 20:58:58,833 - DEBUG - Указание пути к драйверу Edge
+2026-02-28 20:58:58,833 - DEBUG - Запуск Edge WebDriver
+2026-02-28 20:58:58,833 - DEBUG - Skipping Selenium Manager; path to MicrosoftEdge driver specified in Service class: c:\Users\влад\Desktop\kt4\chromedriver-win64\chromedriver.exe
+2026-02-28 20:58:58,843 - DEBUG - Started executable: `c:\Users\влад\Desktop\kt4\chromedriver-win64\chromedriver.exe` in a child process with pid: 18932 using 0 to output -3
+2026-02-28 20:58:59,377 - DEBUG - POST http://localhost:65354/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'MicrosoftEdge', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'ms:edgeOptions': {'extensions': [], 'args': ['--headless=new', '--no-sandbox']}}}}
+2026-02-28 20:58:59,378 - DEBUG - Starting new HTTP connection (1): localhost:65354
+2026-02-28 20:58:59,392 - DEBUG - http://localhost:65354 "POST /session HTTP/1.1" 500 0
+2026-02-28 20:58:59,392 - DEBUG - Remote response: status=500 | data={"value":{"error":"session not created","message":"session not created: No matching capabilities found","stacktrace":"Symbols not available. Dumping unresolved backtrace:\n\t0x7ff6a2f288d5\n\t0x7ff6a2f28930\n\t0x7ff6a2d0165d\n\t0x7ff6a2d8ec0d\n\t0x7ff6a2d8dcfc\n\t0x7ff6a2d8fc48\n\t0x7ff6a2d8fa06\n\t0x7ff6a2d4ac29\n\t0x7ff6a2d4ba93\n\t0x7ff6a3240620\n\t0x7ff6a323af60\n\t0x7ff6a32596c6\n\t0x7ff6a2f45dd4\n\t0x7ff6a2f4ed7c\n\t0x7ff6a2f31ff4\n\t0x7ff6a2f321a5\n\t0x7ff6a2f17ed2\n\t0x7ff8a7c3e8d7\n\t0x7ff8a860c53c\n"}} | headers=HTTPHeaderDict({'Content-Length': '517', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2026-02-28 20:58:59,392 - DEBUG - Finished Request
+2026-02-28 20:59:01,459 - CRITICAL - 💥 Критическая ошибка: Message: session not created: No matching capabilities found; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6a2f288d5
+	0x7ff6a2f28930
+	0x7ff6a2d0165d
+	0x7ff6a2d8ec0d
+	0x7ff6a2d8dcfc
+	0x7ff6a2d8fc48
+	0x7ff6a2d8fa06
+	0x7ff6a2d4ac29
+	0x7ff6a2d4ba93
+	0x7ff6a3240620
+	0x7ff6a323af60
+	0x7ff6a32596c6
+	0x7ff6a2f45dd4
+	0x7ff6a2f4ed7c
+	0x7ff6a2f31ff4
+	0x7ff6a2f321a5
+	0x7ff6a2f17ed2
+	0x7ff8a7c3e8d7
+	0x7ff8a860c53c
+
+2026-02-28 20:59:01,460 - INFO - Результат проверки: ОШИБКА
+2026-02-28 20:59:01,460 - INFO - Работа скрипта завершена
